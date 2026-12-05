@@ -1,12 +1,12 @@
 # Input Assistant
 
-<!-- PROFILE_CARD_START -->
-<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
-<!-- PROFILE_CARD_END -->
-
 **A lightweight Tampermonkey userscript that helps make text entry more accessible.**
 
 Input Assistant adds a floating panel to webpages. Users can prepare or paste text into the panel, focus a supported destination field, and have the script enter the text one character at a time. It is intended to reduce repetitive typing effort for people with motor difficulties, including hand tremors or reduced dexterity.
+
+<!-- PROFILE_CARD_START -->
+<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
+<!-- PROFILE_CARD_END -->
 
 > **Status:** Version 1.0.0 is an early implementation. Compatibility varies by browser and website. Synthetic events are not trusted physical keyboard events, so the script cannot guarantee that it will work around paste restrictions or other website controls.
 
