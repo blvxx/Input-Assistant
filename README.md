@@ -1,5 +1,9 @@
 # Input Assistant
 
+<!-- PROFILE_CARD_START -->
+<!-- Shared personal card will be added after the final image is supplied. Planned path: assets/profile-card.png -->
+<!-- PROFILE_CARD_END -->
+
 **A lightweight Tampermonkey userscript that helps make text entry more accessible.**
 
 Input Assistant adds a floating panel to webpages. Users can prepare or paste text into the panel, focus a supported destination field, and have the script enter the text one character at a time. It is intended to reduce repetitive typing effort for people with motor difficulties, including hand tremors or reduced dexterity.
